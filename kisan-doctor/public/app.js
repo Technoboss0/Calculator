@@ -68,14 +68,22 @@ $("file").onchange = async () => {
 
 // ---- Read the answer aloud ----
 let reading = false;
+window.khedutVoiceDone = () => reading && stopReading();
 function stopReading() {
   reading = false;
   window.speechSynthesis?.cancel();
+  window.KhedutVoice?.stop();
   const b = $("listen");
   if (b) b.textContent = t("listen");
 }
 function read(parts) {
   if (reading) return stopReading();
+  // The Android app reads aloud with the phone's own voice.
+  if (window.KhedutVoice) {
+    reading = window.KhedutVoice.speak(parts.filter(Boolean).join("\n"), lang);
+    $("listen").textContent = t(reading ? "stopListen" : "noVoice");
+    return;
+  }
   const voice = window.speechSynthesis?.getVoices().find((v) => v.lang.replace("_", "-").startsWith(lang));
   if (!voice) { $("listen").textContent = t("noVoice"); return; }
   reading = true;

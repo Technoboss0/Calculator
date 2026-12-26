@@ -21,6 +21,10 @@ To use it on a phone, double-click `Khedut on phone.cmd` (or run `npm run phone`
 
 `render.yaml` in the repository root sets the app up on [Render](https://render.com)'s free plan. In Render choose New > Blueprint, pick this repository and enter `GEMINI_API_KEY` when asked. The free plan sleeps after 15 minutes without visitors, so the next visit can take about a minute to open. `HOURLY_LIMIT_PER_PERSON` and `DAILY_LIMIT` protect the free Google limit; change them in Render to match the limits shown in AI Studio.
 
+## Android app
+
+`npm run apk` builds `android/Khedut.apk` (needs a Java JDK, downloads the other tools once, does not need Android Studio). The app shows the web app and asks for its link the first time. Once there is a permanent address, `npm run apk -- https://your-address` builds one that opens it by itself. Raise `VERSION` in `android/build.js` for every APK you share. Back up `android/signing.p12` and `android/signing-password.txt` somewhere private: without them, phones will not accept updates.
+
 ## How it works
 
 1. The page shrinks the photos in the browser.

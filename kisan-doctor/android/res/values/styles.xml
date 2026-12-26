@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="leaf">#17623A</color>
+    <style name="App" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/leaf</item>
+        <item name="android:colorAccent">@color/leaf</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>

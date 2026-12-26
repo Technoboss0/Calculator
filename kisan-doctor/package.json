@@ -9,6 +9,7 @@
   "scripts": {
     "start": "node --env-file-if-exists=.env server.js",
     "phone": "node phone.js",
+    "apk": "node android/build.js",
     "set-key": "node set-key.js",
     "test": "node --test"
   },
