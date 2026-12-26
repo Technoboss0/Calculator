@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: #dfe7ec; font-family: system-ui, sans-serif;
+    }
+    .calculator { width: 320px; padding: 20px; border-radius: 20px; background: #1d2b36; }
+    #history { height: 20px; color: #9fb2c0; text-align: right; }
+    #display {
+      margin: 4px 0 16px; color: #fff; font-size: 40px;
+      text-align: right; overflow-x: auto; white-space: nowrap;
+    }
+    .keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    button {
+      height: 60px; border: 0; border-radius: 12px; font-size: 22px;
+      background: #32454f; color: #fff; cursor: pointer;
+    }
+    button:hover { filter: brightness(1.15); }
+    .operator { background: #f2b33d; color: #1d2b36; }
+    .wide { grid-column: span 2; }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <div id="history"></div>
+    <div id="display" role="status">0</div>
+    <div class="keys">
+      <button class="wide" data-key="Escape">C</button>
+      <button data-key="Backspace" aria-label="Delete last digit">⌫</button>
+      <button class="operator" data-key="/">÷</button>
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button class="operator" data-key="*">×</button>
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button class="operator" data-key="-">−</button>
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button class="operator" data-key="+">+</button>
+      <button class="wide" data-key="0">0</button>
+      <button data-key=".">.</button>
+      <button class="operator" data-key="=">=</button>
+    </div>
+  </div>
+
+  <script>
+    const display = document.getElementById("display");
+    const historyLine = document.getElementById("history");
+    const symbols = { "+": "+", "-": "−", "*": "×", "/": "÷" };
+
+    let current, previous, operator, startNew;
+
+    function reset() {
+      current = "0";      // number on screen
+      previous = null;    // first number
+      operator = null;    // + - * /
+      startNew = true;    // true when the next digit starts a new number
+    }
+
+    function calculate() {
+      const a = previous;
+      const b = Number(current);
+      let result;
+      if (operator === "+") result = a + b;
+      if (operator === "-") result = a - b;
+      if (operator === "*") result = a * b;
+      if (operator === "/") result = a / b;
+
+      operator = null;
+      startNew = true;
+      // Rounding fixes results like 0.1 + 0.2 = 0.30000000000000004
+      current = Number.isFinite(result)
+        ? String(Number(result.toPrecision(12)))
+        : "Error";
+    }
+
+    function press(key) {
+      if (current === "Error") reset();
+
+      if (/^[0-9]$/.test(key)) {
+        if (startNew || current === "0") current = key;
+        else if (current.length < 15) current += key;
+        startNew = false;
+      } else if (key === ".") {
+        if (startNew) current = "0.";
+        else if (!current.includes(".")) current += ".";
+        startNew = false;
+      } else if (key in symbols) {
+        if (operator && !startNew) calculate();   // allows 2 + 3 + 4
+        if (current !== "Error") {
+          previous = Number(current);
+          operator = key;
+          startNew = true;
+        }
+      } else if (key === "=") {
+        if (operator) calculate();
+      } else if (key === "Backspace") {
+        if (!startNew) current = current.slice(0, -1) || "0";
+      } else if (key === "Escape") {
+        reset();
+      }
+
+      display.textContent = current;
+      historyLine.textContent = operator ? `${previous} ${symbols[operator]}` : "";
+    }
+
+    // Mouse and touch
+    document.querySelector(".keys").addEventListener("click", (event) => {
+      const button = event.target.closest("button");
+      if (button) press(button.dataset.key);
+    });
+
+    // Keyboard
+    document.addEventListener("keydown", (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+      const key = event.key === "Enter" ? "=" : event.key;
+      if (/^[0-9.+\-*/=]$/.test(key) || key === "Backspace" || key === "Escape") {
+        event.preventDefault();
+        press(key);
+      }
+    });
+
+    reset();
+  </script>
+</body>
+</html>
