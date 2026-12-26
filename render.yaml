@@ -1,0 +1,20 @@
+# Settings for hosting Khedut on Render (https://render.com).
+services:
+  - type: web
+    name: khedut
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: kisan-doctor
+    buildCommand: npm ci
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: HOURLY_LIMIT_PER_PERSON
+        value: "20"
+      - key: DAILY_LIMIT
+        value: "150"
+      - key: GEMINI_API_KEY
+        sync: false # Render asks for this; never write it here.

@@ -1,0 +1,60 @@
+{
+  "lastReviewed": "2026-12-27",
+  "schemes": [
+    {
+      "id": "pmfby",
+      "useWhen": "Crop is damaged or yield is at risk from pests, disease, drought, flood, hail, inundation, cyclone or wild animals. Best first choice for crop loss.",
+      "link": "https://pmfby.gov.in",
+      "phone": "14447",
+      "text": {
+        "en": { "name": "PM Fasal Bima Yojana (crop insurance)", "benefit": "Insurance for insured, notified crops. Farmer pays at most 2% (kharif), 1.5% (rabi) or 5% (commercial and horticulture) of the sum insured.", "action": "If already insured, report the loss on 14447 or the Crop Insurance app. For hail, flooding of the field, landslide or wild animal damage, report within 72 hours. Pest and disease loss is normally assessed for the whole notified area, not one field." },
+        "hi": { "name": "प्रधानमंत्री फसल बीमा योजना", "benefit": "अधिसूचित और बीमित फसल का बीमा। किसान का प्रीमियम बीमित राशि का अधिकतम 2% (खरीफ), 1.5% (रबी) या 5% (व्यावसायिक और बागवानी)।", "action": "बीमा पहले से है तो 14447 या Crop Insurance ऐप पर नुकसान बताएँ। ओले, खेत में पानी भरना, भूस्खलन या जंगली जानवर से नुकसान की सूचना 72 घंटे के अंदर दें। कीट और रोग का नुकसान आमतौर पर पूरे अधिसूचित क्षेत्र के लिए आँका जाता है, एक खेत के लिए नहीं।" },
+        "gu": { "name": "પ્રધાનમંત્રી ફસલ બીમા યોજના", "benefit": "સૂચિત અને વીમાકૃત પાકનો વીમો. ખેડૂતનું પ્રીમિયમ વીમા રકમના વધુમાં વધુ 2% (ખરીફ), 1.5% (રવી) કે 5% (વ્યાપારી અને બાગાયતી).", "action": "વીમો પહેલેથી હોય તો 14447 પર કે Crop Insurance એપમાં નુકસાનની જાણ કરો. કરા, ખેતરમાં પાણી ભરાવું, ભૂસ્ખલન કે જંગલી પ્રાણીથી નુકસાનની જાણ 72 કલાકમાં કરો. જીવાત અને રોગનું નુકસાન સામાન્ય રીતે આખા સૂચિત વિસ્તાર માટે ગણાય છે, એક ખેતર માટે નહીં." }
+      }
+    },
+    {
+      "id": "npss",
+      "useWhen": "Any insect or disease problem, especially when the diagnosis is uncertain. Free government pest identification and advice.",
+      "link": null,
+      "phone": null,
+      "text": {
+        "en": { "name": "National Pest Surveillance System (NPSS)", "benefit": "Free government app that identifies pests from photos and gives advice from plant protection experts.", "action": "Search \"NPSS\" in your phone's app store and send a photo of the affected plant." },
+        "hi": { "name": "राष्ट्रीय कीट निगरानी प्रणाली (NPSS)", "benefit": "सरकार का मुफ्त ऐप, जो फोटो से कीट पहचानता है और पौध संरक्षण विशेषज्ञों की सलाह देता है।", "action": "फोन के ऐप स्टोर में \"NPSS\" खोजें और बीमार पौधे की फोटो भेजें।" },
+        "gu": { "name": "રાષ્ટ્રીય જીવાત દેખરેખ પ્રણાલી (NPSS)", "benefit": "સરકારની મફત એપ, જે ફોટા પરથી જીવાત ઓળખે છે અને પાક સંરક્ષણ નિષ્ણાતોની સલાહ આપે છે.", "action": "ફોનના એપ સ્ટોરમાં \"NPSS\" શોધો અને બીમાર છોડનો ફોટો મોકલો." }
+      }
+    },
+    {
+      "id": "kcc_loan",
+      "useWhen": "Damage is medium or high, so the farmer is likely to need money for medicine, seed or re-sowing.",
+      "link": "https://www.jansamarth.in",
+      "phone": null,
+      "text": {
+        "en": { "name": "Kisan Credit Card (low-interest crop loan)", "benefit": "Short-term crop loan at 7% interest, with 3% less for repaying on time, on loans up to ₹3 lakh. These are the 2025-26 rates; ask the bank for the current rate.", "action": "Apply at your bank, cooperative bank or on the Jan Samarth website with land papers and Aadhaar." },
+        "hi": { "name": "किसान क्रेडिट कार्ड (कम ब्याज का फसल ऋण)", "benefit": "₹3 लाख तक के फसल ऋण पर 7% ब्याज, समय पर चुकाने पर 3% की और छूट। ये 2025-26 की दरें हैं; मौजूदा दर बैंक से पूछें।", "action": "ज़मीन के कागज़ और आधार के साथ अपने बैंक, सहकारी बैंक या जन समर्थ वेबसाइट पर आवेदन करें।" },
+        "gu": { "name": "કિસાન ક્રેડિટ કાર્ડ (ઓછા વ્યાજની પાક લોન)", "benefit": "₹3 લાખ સુધીની પાક લોન પર 7% વ્યાજ, સમયસર ચૂકવો તો 3% વધુ રાહત. આ 2025-26ના દર છે; હાલનો દર બેંકમાં પૂછો.", "action": "જમીનના કાગળ અને આધાર સાથે તમારી બેંક, સહકારી બેંક કે જન સમર્થ વેબસાઇટ પર અરજી કરો." }
+      }
+    },
+    {
+      "id": "smam",
+      "useWhen": "Treatment needs spraying over the field, so a sprayer or other plant protection equipment would help.",
+      "link": "https://agrimachinery.nic.in",
+      "phone": null,
+      "text": {
+        "en": { "name": "Farm machinery subsidy (SMAM)", "benefit": "Subsidy on farm machines, including plant protection equipment. The rate depends on your state, category and the machine.", "action": "Ask your block or district agriculture office for the rate and apply before you buy." },
+        "hi": { "name": "कृषि यंत्र सब्सिडी (SMAM)", "benefit": "कृषि यंत्रों पर सब्सिडी, जिसमें पौध संरक्षण उपकरण भी शामिल हैं। दर राज्य, श्रेणी और यंत्र पर निर्भर है।", "action": "ब्लॉक या ज़िला कृषि कार्यालय से दर पूछें और खरीदने से पहले आवेदन करें।" },
+        "gu": { "name": "કૃષિ યંત્ર સબસિડી (SMAM)", "benefit": "ખેતીનાં સાધનો પર સબસિડી, જેમાં પાક સંરક્ષણનાં સાધનો પણ છે. દર રાજ્ય, શ્રેણી અને સાધન પર આધાર રાખે છે.", "action": "તાલુકા કે જિલ્લા ખેતીવાડી કચેરીમાં દર પૂછો અને ખરીદતાં પહેલાં અરજી કરો." }
+      }
+    },
+    {
+      "id": "pm_kisan",
+      "useWhen": "General income support. Not compensation for crop damage, so never put it first.",
+      "link": "https://pmkisan.gov.in",
+      "phone": "155261",
+      "text": {
+        "en": { "name": "PM-KISAN (income support)", "benefit": "₹6,000 a year in three instalments for eligible landholding farmer families. This is not compensation for crop damage.", "action": "Register or check status on the PM-KISAN website or at a Common Service Centre. e-KYC is required." },
+        "hi": { "name": "पीएम-किसान (आय सहायता)", "benefit": "पात्र भूमिधारक किसान परिवारों को साल में ₹6,000, तीन किस्तों में। यह फसल नुकसान का मुआवज़ा नहीं है।", "action": "PM-KISAN वेबसाइट या कॉमन सर्विस सेंटर पर पंजीकरण करें या स्थिति देखें। e-KYC ज़रूरी है।" },
+        "gu": { "name": "પીએમ-કિસાન (આવક સહાય)", "benefit": "પાત્ર જમીનધારક ખેડૂત પરિવારોને વર્ષે ₹6,000, ત્રણ હપ્તામાં. આ પાક નુકસાનનું વળતર નથી.", "action": "PM-KISAN વેબસાઇટ કે કોમન સર્વિસ સેન્ટર પર નોંધણી કરો કે સ્થિતિ જુઓ. e-KYC જરૂરી છે." }
+      }
+    }
+  ]
+}

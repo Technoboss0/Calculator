@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Khedut on your phone</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body { margin: 0; background: #f1f5ec; color: #17261a; font: 18px/1.5 "Segoe UI", system-ui, sans-serif; }
+    main { max-width: 520px; margin: 0 auto; padding: 32px 20px; }
+    h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
+    img { display: block; width: 100%; max-width: 380px; margin: 20px 0; border-radius: 12px; }
+    #link { overflow-wrap: anywhere; font-size: 16px; }
+    button { min-height: 48px; margin: 8px 8px 8px 0; padding: 8px 20px; border: 2px solid #17623a; border-radius: 10px; background: #fff; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+    #stop { border-color: #a3211b; color: #a3211b; }
+    button:focus-visible { outline: 3px solid #f4b400; outline-offset: 2px; }
+    [hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="state" role="status">Connecting…</h1>
+    <p id="help">This takes about 10 seconds.</p>
+    <div id="ready" hidden>
+      <img id="qr" alt="QR code that opens Khedut on your phone">
+      <p id="link"></p>
+      <button id="copy">Copy link</button>
+      <button id="stop">Stop phone access</button>
+      <p>Keep this computer on, awake and connected to the internet. You can close this page.</p>
+      <p>Anyone with this link can use the app, so share it only with people you trust.</p>
+    </div>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let shown, stopped;
+    const show = (state, help, ready) => { $("state").textContent = state; $("help").textContent = help; $("ready").hidden = !ready; };
+    async function update() {
+      if (stopped) return;
+      try {
+        const s = await (await fetch("/status")).json();
+        if (stopped) return;
+        if (s.online) {
+          if (s.link !== shown) { shown = s.link; $("qr").src = s.qr; $("link").textContent = s.link; }
+          show("Khedut is online", "Scan this with your phone camera and tap the link.", true);
+        } else show("Connecting…", "This takes about 10 seconds. Check your internet if it stays like this.", false);
+      } catch { show("Phone access is off", "Double-click “Khedut on phone” on your desktop to start it again.", false); }
+    }
+    $("copy").onclick = async () => { await navigator.clipboard.writeText(shown); $("copy").textContent = "Copied"; setTimeout(() => ($("copy").textContent = "Copy link"), 2000); };
+    $("stop").onclick = async () => { stopped = true; await fetch("/stop", { method: "POST", headers: { "x-khedut": "1" } }).catch(() => {}); show("Phone access is off", "Double-click “Khedut on phone” on your desktop to start it again.", false); };
+    update(); setInterval(update, 2000);
+  </script>
+</body>
+</html>
