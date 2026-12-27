@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ખેડૂત</string>
+    <string name="setup_title">ખેડૂતની લિંક નાખો</string>
+    <string name="setup_help">તમને મળેલી આખી લિંક અહીં પેસ્ટ કરો. લિંક બદલાય તો જ આ ફરી કરવું પડશે.</string>
+    <string name="setup_hint">https://…</string>
+    <string name="open">ખેડૂત ખોલો</string>
+    <string name="retry">ફરી પ્રયત્ન કરો</string>
+    <string name="bad_link">આ આખી લિંક નથી. તે https:// થી શરૂ થવી જોઈએ.</string>
+    <string name="failed">ખેડૂત ખૂલ્યું નહીં. ઇન્ટરનેટ તપાસો. તોય ન ખૂલે તો લિંક બદલાઈ ગઈ છે: નવી લિંક અહીં પેસ્ટ કરો.</string>
+    <string name="choose_photo">પાકનો ફોટો ઉમેરો</string>
+</resources>

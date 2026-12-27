@@ -1,0 +1,27 @@
+{
+  "lastReviewed": "2026-12-27",
+  "source": "Banned / refused / withdrawn / restricted list as on 31 March 2024 (secondary copy), plus paraquat order S.O. 5234(E) of 22 September 2026. Re-check against ppqs.gov.in before relying on it.",
+  "banned": [
+    "alachlor", "aldicarb", "aldrin", "benzene hexachloride", "bhc", "benomyl", "calcium cyanide", "carbaryl",
+    "chlorobenzilate", "chlorbenzilate", "chlordane", "chlorfenvinphos", "copper acetoarsenite", "diazinon",
+    "dibromochloropropane", "dbcp", "dichlorvos", "ddvp", "dicofol", "dieldrin", "dinocap", "endosulfan", "endrin",
+    "ethylmercury chloride", "ethyl mercury chloride", "parathion", "ethylene dibromide", "fenarimol", "fenthion",
+    "heptachlor", "lindane", "hch", "linuron", "maleic hydrazide", "menazon", "methomyl",
+    "methoxyethylmercury chloride", "methoxy ethyl mercury chloride", "metoxuron", "nitrofen", "paraquat",
+    "pentachloronitrobenzene", "pcnb", "quintozene", "pentachlorophenol", "phenylmercury acetate", "phenyl mercury acetate",
+    "phorate", "phosphamidon", "sodium cyanide", "sodium methanearsonate", "msma", "tetradifon", "thiometon",
+    "toxaphene", "camphechlor", "triazophos", "tridemorph", "trichloroacetic acid", "trichloro acetic acid", "trichlorfon",
+    "nicotine sulfate", "dalapon", "ferbam", "formothion", "nickel chloride", "paradichlorobenzene", "simazine",
+    "sirmate", "warfarin", "2 4 5 t", "ammonium sulfamate", "azinphos", "binapacryl", "calcium arsenate",
+    "carbophenothion", "chinomethionate", "dicrotophos", "epn", "fentin", "lead arsenate", "leptophos",
+    "mephosfolan", "mevinphos", "disulfoton", "vamidothion"
+  ],
+  "restrictedNeverSuggest": [
+    "aluminium phosphide", "aluminum phosphide", "captafol", "carbofuran", "chlorpyrifos", "chlorpyriphos", "dazomet",
+    "ddt", "dimethoate", "fenitrothion", "malathion", "methyl bromide", "monocrotophos", "oxyfluorfen",
+    "quinalphos", "trifluralin"
+  ],
+  "bannedOnCrop": {
+    "mancozeb": ["guava", "jowar", "sorghum", "tapioca", "cassava"]
+  }
+}

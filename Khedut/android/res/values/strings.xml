@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Khedut</string>
+    <string name="setup_title">Set the Khedut link</string>
+    <string name="setup_help">Paste the full link you were given. You only do this again if the link changes.</string>
+    <string name="setup_hint">https://…</string>
+    <string name="open">Open Khedut</string>
+    <string name="retry">Try again</string>
+    <string name="bad_link">This is not a full link. It must start with https://</string>
+    <string name="failed">Khedut did not open. Check your internet. If it still fails, the link has changed: paste the new one here.</string>
+    <string name="choose_photo">Add crop photo</string>
+</resources>

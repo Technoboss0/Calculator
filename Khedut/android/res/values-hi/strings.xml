@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">खेडूत</string>
+    <string name="setup_title">खेडूत का लिंक डालें</string>
+    <string name="setup_help">आपको मिला पूरा लिंक यहाँ पेस्ट करें। लिंक बदलने पर ही यह दोबारा करना होगा।</string>
+    <string name="setup_hint">https://…</string>
+    <string name="open">खेडूत खोलें</string>
+    <string name="retry">फिर कोशिश करें</string>
+    <string name="bad_link">यह पूरा लिंक नहीं है। यह https:// से शुरू होना चाहिए।</string>
+    <string name="failed">खेडूत नहीं खुला। इंटरनेट जाँचें। फिर भी न खुले तो लिंक बदल गया है: नया लिंक यहाँ पेस्ट करें।</string>
+    <string name="choose_photo">फसल की फोटो जोड़ें</string>
+</resources>
